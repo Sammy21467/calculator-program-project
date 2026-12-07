@@ -247,3 +247,4 @@ while True:
             else:
                 print("Invalid input. Now exiting program.")
                 exit()
+                print("hello world")
